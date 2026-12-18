@@ -1,0 +1,16 @@
+# Cloudflare Workers örnek yapılandırması. Gizli bilgiler BURAYA YAZILMAZ:
+#   npx wrangler secret put AWQAT_EMAIL
+#   npx wrangler secret put AWQAT_PASSWORD
+name = "nur-api"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "*"
+# Günün ayeti meali (QuranEnc.com). Seçenekler: turkish_rwwad, turkish_shahin, turkish_shaban
+QURANENC_TRANSLATION = "turkish_rwwad"
+
+# Önbellek ve belirteçler için KV (kota korunur, soğuk başlangıçta yeniden giriş yapılmaz)
+[[kv_namespaces]]
+binding = "NUR_CACHE"
+id = "<kv-namespace-id>"

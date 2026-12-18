@@ -1,0 +1,12 @@
+{
+  "name": "nur-api",
+  "private": true,
+  "version": "0.1.0",
+  "description": "NÛR ara sunucusu: Diyanet Awqat Salah API'sine kimlik bilgilerini saklayarak erişir, önbelleğe alır ve uygulamaya sade JSON verir.",
+  "type": "module",
+  "main": "src/worker.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

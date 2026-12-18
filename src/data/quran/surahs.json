@@ -1,0 +1,803 @@
+{
+ "source": "quran-meta@7.1.0 (MIT; Hafs ayet sayıları, Türkçe adlar) + quran-json@3.1.2 (QuranEnc.com Arapça sure adları)",
+ "surahs": [
+  {
+   "n": 1,
+   "name": "Fatiha",
+   "meaning": "Açılış",
+   "nameAr": "الفاتحة",
+   "ayahs": 7
+  },
+  {
+   "n": 2,
+   "name": "Bakara",
+   "meaning": "Sığır",
+   "nameAr": "البقرة",
+   "ayahs": 286
+  },
+  {
+   "n": 3,
+   "name": "Al-i İmran",
+   "meaning": "İmrân ailesi",
+   "nameAr": "آل عمران",
+   "ayahs": 200
+  },
+  {
+   "n": 4,
+   "name": "Nisa",
+   "meaning": "Kadınlar",
+   "nameAr": "النساء",
+   "ayahs": 176
+  },
+  {
+   "n": 5,
+   "name": "Maide",
+   "meaning": "Sofra",
+   "nameAr": "المائدة",
+   "ayahs": 120
+  },
+  {
+   "n": 6,
+   "name": "Enam",
+   "meaning": "Ehli hayvanlar",
+   "nameAr": "الأنعام",
+   "ayahs": 165
+  },
+  {
+   "n": 7,
+   "name": "Araf",
+   "meaning": "Yüksek yerler",
+   "nameAr": "الأعراف",
+   "ayahs": 206
+  },
+  {
+   "n": 8,
+   "name": "Enfal",
+   "meaning": "Savaş ganimetleri",
+   "nameAr": "الأنفال",
+   "ayahs": 75
+  },
+  {
+   "n": 9,
+   "name": "Tevbe",
+   "meaning": "Tövbe",
+   "nameAr": "التوبة",
+   "ayahs": 129
+  },
+  {
+   "n": 10,
+   "name": "Yunus",
+   "meaning": "Peygamber Yunus",
+   "nameAr": "يونس",
+   "ayahs": 109
+  },
+  {
+   "n": 11,
+   "name": "Hud",
+   "meaning": "Peygamber Hud",
+   "nameAr": "هود",
+   "ayahs": 123
+  },
+  {
+   "n": 12,
+   "name": "Yusuf",
+   "meaning": "Peygamber Yusuf",
+   "nameAr": "يوسف",
+   "ayahs": 111
+  },
+  {
+   "n": 13,
+   "name": "Rad",
+   "meaning": "Gök gürültüsü",
+   "nameAr": "الرعد",
+   "ayahs": 43
+  },
+  {
+   "n": 14,
+   "name": "İbrahim",
+   "meaning": "Peygamber İbrahim",
+   "nameAr": "ابراهيم",
+   "ayahs": 52
+  },
+  {
+   "n": 15,
+   "name": "Hicr",
+   "meaning": "Taşlı sahe",
+   "nameAr": "الحجر",
+   "ayahs": 99
+  },
+  {
+   "n": 16,
+   "name": "Nahl",
+   "meaning": "Bal arısı",
+   "nameAr": "النحل",
+   "ayahs": 128
+  },
+  {
+   "n": 17,
+   "name": "İsra",
+   "meaning": "Geceleyin yürütmek",
+   "nameAr": "الإسراء",
+   "ayahs": 111
+  },
+  {
+   "n": 18,
+   "name": "Kehf",
+   "meaning": "Mağara",
+   "nameAr": "الكهف",
+   "ayahs": 110
+  },
+  {
+   "n": 19,
+   "name": "Meryem",
+   "meaning": "Meryem",
+   "nameAr": "مريم",
+   "ayahs": 98
+  },
+  {
+   "n": 20,
+   "name": "Ta Ha",
+   "meaning": "Ta-Ha",
+   "nameAr": "طه",
+   "ayahs": 135
+  },
+  {
+   "n": 21,
+   "name": "Enbiya",
+   "meaning": "Peygamberler",
+   "nameAr": "الأنبياء",
+   "ayahs": 112
+  },
+  {
+   "n": 22,
+   "name": "Hac",
+   "meaning": "Hac",
+   "nameAr": "الحج",
+   "ayahs": 78
+  },
+  {
+   "n": 23,
+   "name": "Müminun",
+   "meaning": "Mü'minler",
+   "nameAr": "المؤمنون",
+   "ayahs": 118
+  },
+  {
+   "n": 24,
+   "name": "Nur",
+   "meaning": "Işık",
+   "nameAr": "النور",
+   "ayahs": 64
+  },
+  {
+   "n": 25,
+   "name": "Furkan",
+   "meaning": "Ayırmak",
+   "nameAr": "الفرقان",
+   "ayahs": 77
+  },
+  {
+   "n": 26,
+   "name": "Şuara",
+   "meaning": "Şairler",
+   "nameAr": "الشعراء",
+   "ayahs": 227
+  },
+  {
+   "n": 27,
+   "name": "Neml",
+   "meaning": "Karınca",
+   "nameAr": "النمل",
+   "ayahs": 93
+  },
+  {
+   "n": 28,
+   "name": "Kasas",
+   "meaning": "Kıssalar",
+   "nameAr": "القصص",
+   "ayahs": 88
+  },
+  {
+   "n": 29,
+   "name": "Ankebut",
+   "meaning": "Örümcek",
+   "nameAr": "العنكبوت",
+   "ayahs": 69
+  },
+  {
+   "n": 30,
+   "name": "Rum",
+   "meaning": "Romalılar",
+   "nameAr": "الروم",
+   "ayahs": 60
+  },
+  {
+   "n": 31,
+   "name": "Lokman",
+   "meaning": "Peygamber Lokman",
+   "nameAr": "لقمان",
+   "ayahs": 34
+  },
+  {
+   "n": 32,
+   "name": "Secde",
+   "meaning": "Secde",
+   "nameAr": "السجدة",
+   "ayahs": 30
+  },
+  {
+   "n": 33,
+   "name": "Ahzab",
+   "meaning": "Gruplar",
+   "nameAr": "الأحزاب",
+   "ayahs": 73
+  },
+  {
+   "n": 34,
+   "name": "Sebe",
+   "meaning": "Seba",
+   "nameAr": "سبإ",
+   "ayahs": 54
+  },
+  {
+   "n": 35,
+   "name": "Fatır",
+   "meaning": "Yaratan",
+   "nameAr": "فاطر",
+   "ayahs": 45
+  },
+  {
+   "n": 36,
+   "name": "Yasin",
+   "meaning": "Yasin",
+   "nameAr": "يس",
+   "ayahs": 83
+  },
+  {
+   "n": 37,
+   "name": "Saffat",
+   "meaning": "Sıra sıra dizilenler",
+   "nameAr": "الصافات",
+   "ayahs": 182
+  },
+  {
+   "n": 38,
+   "name": "Sad",
+   "meaning": "Sad",
+   "nameAr": "ص",
+   "ayahs": 88
+  },
+  {
+   "n": 39,
+   "name": "Zümer",
+   "meaning": "Zümreler",
+   "nameAr": "الزمر",
+   "ayahs": 75
+  },
+  {
+   "n": 40,
+   "name": "Mümin",
+   "meaning": "İnanan kimse",
+   "nameAr": "غافر",
+   "ayahs": 85
+  },
+  {
+   "n": 41,
+   "name": "Fussilet",
+   "meaning": "Genişçe açıklandı",
+   "nameAr": "فصلت",
+   "ayahs": 54
+  },
+  {
+   "n": 42,
+   "name": "Şura",
+   "meaning": "Danışma",
+   "nameAr": "الشورى",
+   "ayahs": 53
+  },
+  {
+   "n": 43,
+   "name": "Zuhruf",
+   "meaning": "Mücevher",
+   "nameAr": "الزخرف",
+   "ayahs": 89
+  },
+  {
+   "n": 44,
+   "name": "Duhan",
+   "meaning": "Duman",
+   "nameAr": "الدخان",
+   "ayahs": 59
+  },
+  {
+   "n": 45,
+   "name": "Casiye",
+   "meaning": "Diz üstü çöken",
+   "nameAr": "الجاثية",
+   "ayahs": 37
+  },
+  {
+   "n": 46,
+   "name": "Ahkaf",
+   "meaning": "Kum yığınları",
+   "nameAr": "الأحقاف",
+   "ayahs": 35
+  },
+  {
+   "n": 47,
+   "name": "Muhammed",
+   "meaning": "Peygamber Muhammed",
+   "nameAr": "محمد",
+   "ayahs": 38
+  },
+  {
+   "n": 48,
+   "name": "Fetih",
+   "meaning": "Fetih",
+   "nameAr": "الفتح",
+   "ayahs": 29
+  },
+  {
+   "n": 49,
+   "name": "Hucurat",
+   "meaning": "Odalar",
+   "nameAr": "الحجرات",
+   "ayahs": 18
+  },
+  {
+   "n": 50,
+   "name": "Kaf",
+   "meaning": "Kaf",
+   "nameAr": "ق",
+   "ayahs": 45
+  },
+  {
+   "n": 51,
+   "name": "Zariyat",
+   "meaning": "Esip savuran rüzgârlar",
+   "nameAr": "الذاريات",
+   "ayahs": 60
+  },
+  {
+   "n": 52,
+   "name": "Tur",
+   "meaning": "Sina dağı",
+   "nameAr": "الطور",
+   "ayahs": 49
+  },
+  {
+   "n": 53,
+   "name": "Necm",
+   "meaning": "Yıldız",
+   "nameAr": "النجم",
+   "ayahs": 62
+  },
+  {
+   "n": 54,
+   "name": "Kamer",
+   "meaning": "Ay",
+   "nameAr": "القمر",
+   "ayahs": 55
+  },
+  {
+   "n": 55,
+   "name": "Rahman",
+   "meaning": "Rahimli olan",
+   "nameAr": "الرحمن",
+   "ayahs": 78
+  },
+  {
+   "n": 56,
+   "name": "Vakıa",
+   "meaning": "Kıyamet",
+   "nameAr": "الواقعة",
+   "ayahs": 96
+  },
+  {
+   "n": 57,
+   "name": "Hadıd",
+   "meaning": "Demir",
+   "nameAr": "الحديد",
+   "ayahs": 29
+  },
+  {
+   "n": 58,
+   "name": "Mücadele",
+   "meaning": "Münakaşa etmek",
+   "nameAr": "المجادلة",
+   "ayahs": 22
+  },
+  {
+   "n": 59,
+   "name": "Haşr",
+   "meaning": "Toplanmak",
+   "nameAr": "الحشر",
+   "ayahs": 24
+  },
+  {
+   "n": 60,
+   "name": "Mümtehine",
+   "meaning": "İmtihan eden",
+   "nameAr": "الممتحنة",
+   "ayahs": 13
+  },
+  {
+   "n": 61,
+   "name": "Saf",
+   "meaning": "Sıra",
+   "nameAr": "الصف",
+   "ayahs": 14
+  },
+  {
+   "n": 62,
+   "name": "Cuma",
+   "meaning": "Cuma günü",
+   "nameAr": "الجمعة",
+   "ayahs": 11
+  },
+  {
+   "n": 63,
+   "name": "Münafikun",
+   "meaning": "Münafıklar",
+   "nameAr": "المنافقون",
+   "ayahs": 11
+  },
+  {
+   "n": 64,
+   "name": "Tegabun",
+   "meaning": "Aldanma",
+   "nameAr": "التغابن",
+   "ayahs": 18
+  },
+  {
+   "n": 65,
+   "name": "Talak",
+   "meaning": "Boşamak",
+   "nameAr": "الطلاق",
+   "ayahs": 12
+  },
+  {
+   "n": 66,
+   "name": "Tahrim",
+   "meaning": "Haram kılmak",
+   "nameAr": "التحريم",
+   "ayahs": 12
+  },
+  {
+   "n": 67,
+   "name": "Mülk",
+   "meaning": "Mülk",
+   "nameAr": "الملك",
+   "ayahs": 30
+  },
+  {
+   "n": 68,
+   "name": "Kalem",
+   "meaning": "Kalem",
+   "nameAr": "القلم",
+   "ayahs": 52
+  },
+  {
+   "n": 69,
+   "name": "Hakka",
+   "meaning": "Hakk olan kıyamet",
+   "nameAr": "الحاقة",
+   "ayahs": 52
+  },
+  {
+   "n": 70,
+   "name": "Mearic",
+   "meaning": "Yükselme yolları",
+   "nameAr": "المعارج",
+   "ayahs": 44
+  },
+  {
+   "n": 71,
+   "name": "Nuh",
+   "meaning": "Peygamber Nuh",
+   "nameAr": "نوح",
+   "ayahs": 28
+  },
+  {
+   "n": 72,
+   "name": "Cin",
+   "meaning": "Cin",
+   "nameAr": "الجن",
+   "ayahs": 28
+  },
+  {
+   "n": 73,
+   "name": "Müzzemmil",
+   "meaning": "Örtünüp bürünen",
+   "nameAr": "المزمل",
+   "ayahs": 20
+  },
+  {
+   "n": 74,
+   "name": "Müddessir",
+   "meaning": "Bürünüp sarınan",
+   "nameAr": "المدثر",
+   "ayahs": 56
+  },
+  {
+   "n": 75,
+   "name": "Kıyame",
+   "meaning": "Kıyamet",
+   "nameAr": "القيامة",
+   "ayahs": 40
+  },
+  {
+   "n": 76,
+   "name": "İnsan",
+   "meaning": "İnsan",
+   "nameAr": "الانسان",
+   "ayahs": 31
+  },
+  {
+   "n": 77,
+   "name": "Mürselat",
+   "meaning": "Gönderilenler",
+   "nameAr": "المرسلات",
+   "ayahs": 50
+  },
+  {
+   "n": 78,
+   "name": "Nebe",
+   "meaning": "Haber",
+   "nameAr": "النبإ",
+   "ayahs": 40
+  },
+  {
+   "n": 79,
+   "name": "Naziat",
+   "meaning": "Ruhları çekip alan melekler",
+   "nameAr": "النازعات",
+   "ayahs": 46
+  },
+  {
+   "n": 80,
+   "name": "Abese",
+   "meaning": "Yüzünü ekşitti",
+   "nameAr": "عبس",
+   "ayahs": 42
+  },
+  {
+   "n": 81,
+   "name": "Tekvir",
+   "meaning": "Dürmek",
+   "nameAr": "التكوير",
+   "ayahs": 29
+  },
+  {
+   "n": 82,
+   "name": "İnfitar",
+   "meaning": "Yarılmak",
+   "nameAr": "الإنفطار",
+   "ayahs": 19
+  },
+  {
+   "n": 83,
+   "name": "Mutaffifın",
+   "meaning": "Ölçüde hile yapan",
+   "nameAr": "المطففين",
+   "ayahs": 36
+  },
+  {
+   "n": 84,
+   "name": "İnşikak",
+   "meaning": "Yarılmak",
+   "nameAr": "الإنشقاق",
+   "ayahs": 25
+  },
+  {
+   "n": 85,
+   "name": "Büruc",
+   "meaning": "Burçlar",
+   "nameAr": "البروج",
+   "ayahs": 22
+  },
+  {
+   "n": 86,
+   "name": "Tarık",
+   "meaning": "Gece gelen",
+   "nameAr": "الطارق",
+   "ayahs": 17
+  },
+  {
+   "n": 87,
+   "name": "Ala",
+   "meaning": "En yüce",
+   "nameAr": "الأعلى",
+   "ayahs": 19
+  },
+  {
+   "n": 88,
+   "name": "Gaşiye",
+   "meaning": "Kaplayıp büyüyen",
+   "nameAr": "الغاشية",
+   "ayahs": 26
+  },
+  {
+   "n": 89,
+   "name": "Fecr",
+   "meaning": "İmsak",
+   "nameAr": "الفجر",
+   "ayahs": 30
+  },
+  {
+   "n": 90,
+   "name": "Beled",
+   "meaning": "Şehir",
+   "nameAr": "البلد",
+   "ayahs": 20
+  },
+  {
+   "n": 91,
+   "name": "Şems",
+   "meaning": "Güneş",
+   "nameAr": "الشمس",
+   "ayahs": 15
+  },
+  {
+   "n": 92,
+   "name": "Leyl",
+   "meaning": "Gece",
+   "nameAr": "الليل",
+   "ayahs": 21
+  },
+  {
+   "n": 93,
+   "name": "Duha",
+   "meaning": "Kuşluk vakti",
+   "nameAr": "الضحى",
+   "ayahs": 11
+  },
+  {
+   "n": 94,
+   "name": "İnşirah",
+   "meaning": "Açılmak",
+   "nameAr": "الشرح",
+   "ayahs": 8
+  },
+  {
+   "n": 95,
+   "name": "Tin",
+   "meaning": "İncir",
+   "nameAr": "التين",
+   "ayahs": 8
+  },
+  {
+   "n": 96,
+   "name": "Alak",
+   "meaning": "Kan pıhtısı",
+   "nameAr": "العلق",
+   "ayahs": 19
+  },
+  {
+   "n": 97,
+   "name": "Kadir",
+   "meaning": "Kadr",
+   "nameAr": "القدر",
+   "ayahs": 5
+  },
+  {
+   "n": 98,
+   "name": "Beyyine",
+   "meaning": "Apaçık delil",
+   "nameAr": "البينة",
+   "ayahs": 8
+  },
+  {
+   "n": 99,
+   "name": "Zilzal",
+   "meaning": "Deprem",
+   "nameAr": "الزلزلة",
+   "ayahs": 8
+  },
+  {
+   "n": 100,
+   "name": "Adiyat",
+   "meaning": "Hızlı koşan atlar",
+   "nameAr": "العاديات",
+   "ayahs": 11
+  },
+  {
+   "n": 101,
+   "name": "Karia",
+   "meaning": "Çarpan",
+   "nameAr": "القارعة",
+   "ayahs": 11
+  },
+  {
+   "n": 102,
+   "name": "Tekasür",
+   "meaning": "Çoklukla övünmek",
+   "nameAr": "التكاثر",
+   "ayahs": 8
+  },
+  {
+   "n": 103,
+   "name": "Asr",
+   "meaning": "İkindi vakti",
+   "nameAr": "العصر",
+   "ayahs": 3
+  },
+  {
+   "n": 104,
+   "name": "Hümeze",
+   "meaning": "İnsanları arkadan çekiştiren",
+   "nameAr": "الهمزة",
+   "ayahs": 9
+  },
+  {
+   "n": 105,
+   "name": "Fil",
+   "meaning": "Fil",
+   "nameAr": "الفيل",
+   "ayahs": 5
+  },
+  {
+   "n": 106,
+   "name": "Kureyş",
+   "meaning": "Qüreyş",
+   "nameAr": "قريش",
+   "ayahs": 4
+  },
+  {
+   "n": 107,
+   "name": "Maun",
+   "meaning": "Yardım ve zekât",
+   "nameAr": "الماعون",
+   "ayahs": 7
+  },
+  {
+   "n": 108,
+   "name": "Kevser",
+   "meaning": "Bereket",
+   "nameAr": "الكوثر",
+   "ayahs": 3
+  },
+  {
+   "n": 109,
+   "name": "Kafirun",
+   "meaning": "İnkârcılar",
+   "nameAr": "الكافرون",
+   "ayahs": 6
+  },
+  {
+   "n": 110,
+   "name": "Nasr",
+   "meaning": "Yardım",
+   "nameAr": "النصر",
+   "ayahs": 3
+  },
+  {
+   "n": 111,
+   "name": "Tebbet",
+   "meaning": "Kurusun",
+   "nameAr": "المسد",
+   "ayahs": 5
+  },
+  {
+   "n": 112,
+   "name": "İhlas",
+   "meaning": "Samimi olmak",
+   "nameAr": "الإخلاص",
+   "ayahs": 4
+  },
+  {
+   "n": 113,
+   "name": "Felak",
+   "meaning": "Sabah aydınlığı",
+   "nameAr": "الفلق",
+   "ayahs": 5
+  },
+  {
+   "n": 114,
+   "name": "Nas",
+   "meaning": "İnsanlar",
+   "nameAr": "الناس",
+   "ayahs": 6
+  }
+ ]
+}

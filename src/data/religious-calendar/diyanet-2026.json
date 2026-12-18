@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "revision": 1,
+  "verified": true,
+  "source": {
+    "name": "T.C. Diyanet İşleri Başkanlığı · Vakit Hesaplama · 2026 Yılı Dini Günler",
+    "url": "https://vakithesaplama.diyanet.gov.tr/dinigunler.php?yil=2026",
+    "checkedAt": "2026-12-12"
+  },
+  "monthStarts": [
+    {
+      "hy": 1447,
+      "hm": 7,
+      "date": "2025-12-21",
+      "check": "derived",
+      "note": "26 Receb 1447 = 15 Ocak 2026 (Miraç) satırından geri sayılarak"
+    },
+    {
+      "hy": 1447,
+      "hm": 8,
+      "date": "2026-01-20",
+      "check": "official"
+    },
+    {
+      "hy": 1447,
+      "hm": 9,
+      "date": "2026-02-19",
+      "check": "official"
+    },
+    {
+      "hy": 1447,
+      "hm": 10,
+      "date": "2026-03-20",
+      "check": "official"
+    },
+    {
+      "hy": 1447,
+      "hm": 11,
+      "date": "2026-04-18",
+      "check": "official"
+    },
+    {
+      "hy": 1447,
+      "hm": 12,
+      "date": "2026-05-18",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 1,
+      "date": "2026-06-16",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 2,
+      "date": "2026-07-15",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 3,
+      "date": "2026-08-14",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 4,
+      "date": "2026-09-12",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 5,
+      "date": "2026-10-12",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 6,
+      "date": "2026-11-10",
+      "check": "official"
+    },
+    {
+      "hy": 1448,
+      "hm": 7,
+      "date": "2026-12-10",
+      "check": "official"
+    }
+  ],
+  "events": [
+    {
+      "id": "2026-mirac",
+      "type": "mirac",
+      "date": "2026-01-15",
+      "hijri": [
+        1447,
+        7,
+        26
+      ],
+      "weekday": "Perşembe",
+      "check": "official"
+    },
+    {
+      "id": "2026-berat",
+      "type": "berat",
+      "date": "2026-02-02",
+      "hijri": [
+        1447,
+        8,
+        14
+      ],
+      "weekday": "Pazartesi",
+      "check": "official"
+    },
+    {
+      "id": "2026-ramazan",
+      "type": "ramazan",
+      "date": "2026-02-19",
+      "hijri": [
+        1447,
+        9,
+        1
+      ],
+      "weekday": "Perşembe",
+      "check": "official"
+    },
+    {
+      "id": "2026-kadir",
+      "type": "kadir",
+      "date": "2026-03-16",
+      "hijri": [
+        1447,
+        9,
+        26
+      ],
+      "weekday": "Pazartesi",
+      "check": "official"
+    },
+    {
+      "id": "2026-ramazan-arefe",
+      "type": "arefe-ramazan",
+      "date": "2026-03-19",
+      "hijri": [
+        1447,
+        9,
+        29
+      ],
+      "weekday": "Perşembe",
+      "check": "official"
+    },
+    {
+      "id": "2026-ramazan-bayrami",
+      "type": "ramazan-bayrami",
+      "date": "2026-03-20",
+      "endDate": "2026-03-22",
+      "hijri": [
+        1447,
+        10,
+        1
+      ],
+      "weekday": "Cuma",
+      "check": "official"
+    },
+    {
+      "id": "2026-kurban-arefe",
+      "type": "arefe-kurban",
+      "date": "2026-05-26",
+      "hijri": [
+        1447,
+        12,
+        9
+      ],
+      "weekday": "Salı",
+      "check": "official"
+    },
+    {
+      "id": "2026-kurban-bayrami",
+      "type": "kurban-bayrami",
+      "date": "2026-05-27",
+      "endDate": "2026-05-30",
+      "hijri": [
+        1447,
+        12,
+        10
+      ],
+      "weekday": "Çarşamba",
+      "check": "official"
+    },
+    {
+      "id": "2026-hicri-yilbasi",
+      "type": "hicri-yilbasi",
+      "date": "2026-06-16",
+      "hijri": [
+        1448,
+        1,
+        1
+      ],
+      "weekday": "Salı",
+      "check": "official"
+    },
+    {
+      "id": "2026-asure",
+      "type": "asure",
+      "date": "2026-06-25",
+      "hijri": [
+        1448,
+        1,
+        10
+      ],
+      "weekday": "Perşembe",
+      "check": "official"
+    },
+    {
+      "id": "2026-mevlid",
+      "type": "mevlid",
+      "date": "2026-08-24",
+      "hijri": [
+        1448,
+        3,
+        11
+      ],
+      "weekday": "Pazartesi",
+      "check": "official"
+    },
+    {
+      "id": "2026-uc-aylar",
+      "type": "uc-aylar",
+      "date": "2026-12-10",
+      "hijri": [
+        1448,
+        7,
+        1
+      ],
+      "weekday": "Perşembe",
+      "check": "official"
+    },
+    {
+      "id": "2026-regaib",
+      "type": "regaib",
+      "date": "2026-12-10",
+      "hijri": [
+        1448,
+        7,
+        1
+      ],
+      "weekday": "Perşembe",
+      "check": "official"
+    }
+  ]
+}
