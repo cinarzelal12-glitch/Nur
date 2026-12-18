@@ -41,3 +41,15 @@ example
 # generated native folders
 /ios
 /android
+
+# --- Gizli bilgiler: ASLA yukleme ---
+.env
+.env.*
+!.env.example
+*.keystore
+credentials.json
+*service-account*.json
+AuthKey_*.p8
+server/.dev.vars
+server/wrangler.toml
+server/.wrangler/
